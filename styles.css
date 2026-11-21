@@ -186,7 +186,8 @@ h1 {
 .olympic-rings i:nth-child(5) { top: 15px; left: 38px; border-color: #28964b; }
 .olympic-heading-mark { --rings-scale: .86; }
 
-.hockey-mark {
+.hockey-mark,
+.world-map-mark {
   display: inline-flex;
   flex: 0 0 auto;
   width: clamp(92px, 17vw, 132px);
@@ -194,6 +195,35 @@ h1 {
   align-items: center;
   justify-content: center;
   font-size: clamp(3.3rem, 9vw, 5.2rem);
+}
+
+.page.world-map-page {
+  display: flex;
+  width: min(1200px, calc(100% - 28px));
+  height: 100vh;
+  height: 100dvh;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px 0;
+}
+
+.world-map-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.world-map-heading .back-link { margin: 0; }
+.world-map-heading h1 { margin: 0; font-size: clamp(1.5rem, 4vw, 2rem); }
+
+.world-map-frame {
+  width: 100%;
+  min-height: 300px;
+  flex: 1;
+  border: 1px solid var(--border);
+  border-radius: 12px;
 }
 
 .dinosaur-menu-item {
