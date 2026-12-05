@@ -1337,6 +1337,7 @@ h1 {
 .topic-soccer { background: #ffdfad; color: #713315; }
 .topic-bluey { background: #cfe8ff; color: #174f88; }
 .topic-trucks { background: #ffe67f; color: #4d4315; }
+.topic-math { background: #ffe0cc; color: #7a3619; }
 .topic-button:focus-visible, .answer-button:focus-visible, .change-topic-button:focus-visible, .next-question-button:focus-visible { outline: 5px solid #1967a3; outline-offset: 4px; }
 .quiz-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 12px 0 20px; }
 .change-topic-button { padding: 11px 15px; background: #fff; border: 3px solid #20303d; border-radius: 11px; color: #20303d; cursor: pointer; font: inherit; font-weight: 850; }

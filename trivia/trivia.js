@@ -10,7 +10,8 @@
     stories: "Hotel Flamingo",
     soccer: "World Cup soccer",
     bluey: "Bluey",
-    trucks: "Trucks & machines"
+    trucks: "Trucks & machines",
+    math: "Math Trivia"
   };
   const difficultyNames = { easy: "Warm-up", standard: "Think it through", challenge: "Big challenge" };
   const topicScreen = document.getElementById("topic-screen");
@@ -92,7 +93,7 @@
     document.querySelector("[data-topic='all']").focus({ preventScroll: true });
   }
 
-  if (!window.TRIVIA_QUESTIONS || window.TRIVIA_QUESTIONS.length !== 1301 || !window.TRIVIA_DECK) {
+  if (!window.TRIVIA_QUESTIONS || window.TRIVIA_QUESTIONS.length !== 1361 || !window.TRIVIA_DECK) {
     fail();
     return;
   }
