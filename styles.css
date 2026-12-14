@@ -65,6 +65,17 @@ h1 {
 
 .main-menu { display: grid; gap: 16px; }
 
+.home-footer {
+  margin-top: auto;
+  padding-top: 32px;
+  color: var(--muted);
+  font-size: .875rem;
+  text-align: center;
+}
+
+.home-footer a { display: inline-block; padding: 12px; }
+.home-footer a:hover { color: var(--text); }
+
 .menu-item.golf-menu-item { background: #dcecf8; border-color: #173f5f; }
 .menu-item.golf-menu-item:hover { background: #c6e0f4; }
 .golf-menu-mark {
